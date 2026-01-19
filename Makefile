@@ -70,7 +70,8 @@ dbuild:
 
 ##   dclean              Clean docker images and volumes
 .PHONY: dclean
-dclean: clean
+dclean: 
+	docker compose exec app bash -c "make clean"
 	docker compose down
 	docker volume rm plhdb_pgdata
 
@@ -93,13 +94,13 @@ db-init:
 	docker compose exec app bash -c "make install_www"
 
 # Install utility scripts
-	docker compose exec app bash -c "cd $(BIN_PATH) && make install"
+	docker compose exec app bash -c "cd $(BIN_PATH) && PLHDB_DB=plhdb make install"
 
 # Create roles
-	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=postgres make roles"
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=postgres PLHDB_DB=plhdb make roles"
 
 # Create databases
-	docker compose exec app bash -c "cd $(DB_PATH) && make databases"
+	docker compose exec app bash -c "cd $(DB_PATH) && PLHDB_DB=plhdb make databases"
 
 # Install tables, functions, views, triggers, policies
-	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=foo make install"
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=foo PLHDB_DB=plhdb make install"
