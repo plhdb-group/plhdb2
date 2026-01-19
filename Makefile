@@ -62,3 +62,44 @@ clean:
 	rm -rf www
 	make -C db clean
 	make -C bin clean
+
+##   dbuild              Build docker images and volumes in detached mode
+.PHONY: dbuild
+dbuild:
+	docker compose up -d
+
+##   dclean              Clean docker images and volumes
+.PHONY: dclean
+dclean: clean
+	docker compose down
+	docker volume rm plhdb_pgdata
+
+##   dbump              Reload docker
+.PHONY: dbump
+dbump:
+	docker compose down && docker compose up -d
+
+
+# POSTGRES_CONTAINER=$(shell docker compose ps -q db)
+BIN_PATH=./bin
+DB_PATH=./db
+
+# use TCP instead of Unix socket
+export SERVERHOST=localhost
+
+.PHONY: db-init
+db-init:
+# Install www
+	docker compose exec app bash -c "make install_www"
+
+# Install utility scripts
+	docker compose exec app bash -c "cd $(BIN_PATH) && make install"
+
+# Create roles
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=postgres make roles"
+
+# Create databases
+	docker compose exec app bash -c "cd $(DB_PATH) && make databases"
+
+# Install tables, functions, views, triggers, policies
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=foo make install"
