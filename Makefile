@@ -63,10 +63,15 @@ clean:
 	make -C db clean
 	make -C bin clean
 
+##   dup                 Compose docker images and volumes in detached mode
+.PHONY: dup
+dbuild:
+	docker compose up -d
+
 ##   dbuild              Build docker images and volumes in detached mode
 .PHONY: dbuild
 dbuild:
-	docker compose up -d
+	docker compose up -d --build
 
 ##   dclean              Clean docker images and volumes
 .PHONY: dclean
@@ -75,11 +80,16 @@ dclean:
 	docker compose down
 	docker volume rm plhdb_pgdata
 
-##   dbump              Reload docker
-.PHONY: dbump
+##   dreup              Re-compose docker
+.PHONY: dreup
 dbump:
 	docker compose down && docker compose up -d
 
+
+##   drebuild           Re-build docker
+.PHONY: drebuild
+dbump:
+	docker compose down && docker compose up -d --build
 
 # POSTGRES_CONTAINER=$(shell docker compose ps -q db)
 BIN_PATH=./bin
