@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="32cm" height="51cm" viewBox="79 37 630 1006" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="640" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="640" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="584.526" y="655.16">
+        <tspan x="584.526" y="655.16">SITE</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="680" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="680" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="585" y="695">
+        <tspan x="585" y="695">Name</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="700" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="700" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="584.564" y="715.18">
+        <tspan x="584.564" y="715.18">Latitude</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="720" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="720" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="584.564" y="735.18">
+        <tspan x="584.564" y="735.18">Longitude</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="740" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="740" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="584.564" y="755.18">
+        <tspan x="584.564" y="755.18">Geodetic_Datum</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="580" y="660" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="580" y="660" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="584.564" y="675.18">
+        <tspan x="584.564" y="675.18">SiteiId</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="240,690 280,690 280,610 360,610 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="350" y1="610" x2="360" y2="615"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="350" y1="610" x2="360" y2="605"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 347.5 610 C 347.5,612.5 346.25,615 345,615 C 343.75,615 342.5,612.5 342.5,610 C 342.5,607.5 343.75,605 345,605 C 346.25,605 347.5,607.5 347.5,610"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="100,330 80,330 80,190 340,190 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="330" y1="190" x2="340" y2="195"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="330" y1="190" x2="340" y2="185"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 327.5 190 C 327.5,192.5 326.25,195 325,195 C 323.75,195 322.5,192.5 322.5,190 C 322.5,187.5 323.75,185 325,185 C 326.25,185 327.5,187.5 327.5,190"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="580,670 540,670 540,630 480,630 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="490" y1="630" x2="480" y2="625"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="490" y1="630" x2="480" y2="635"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 492.5 630 C 492.5,627.5 493.75,625 495,625 C 496.25,625 497.5,627.5 497.5,630 C 497.5,632.5 496.25,635 495,635 C 493.75,635 492.5,632.5 492.5,630"/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="240" y="600">
+    <tspan x="240" y="600">Taxon of</tspan>
+    <tspan x="240" y="616">study</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="260" y="711">
+    <tspan x="260" y="711">Studies of</tspan>
+    <tspan x="260" y="727">the taxon</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="500" y="694">
+    <tspan x="500" y="694">Studies at</tspan>
+    <tspan x="500" y="710">the site</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="500" y="600">
+    <tspan x="500" y="600">Site of</tspan>
+    <tspan x="500" y="616">stuidy</tspan>
+  </text>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="100" y="340" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="100" y="340" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="104" y="355">
+        <tspan x="104" y="355">(more...)</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="100" y="320" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="100" y="320" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="104" y="335">
+        <tspan x="104" y="335">Rolname</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="100" y="300" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="100" y="300" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="105" y="315">
+        <tspan x="105" y="315">Oid</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="100" y="280" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="100" y="280" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="104.526" y="295.16">
+        <tspan x="104.526" y="295.16">PG_ROLES</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="300" y="440" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="300" y="440" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="304.564" y="455.18">
+        <tspan x="304.564" y="455.18">(more...)</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="300" y="420" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="300" y="420" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="305" y="435">
+        <tspan x="305" y="435">Description</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="300" y="400" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="300" y="400" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="304.564" y="415.18">
+        <tspan x="304.564" y="415.18">Objoid</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="300" y="380" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="300" y="380" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="304.526" y="395.16">
+        <tspan x="304.526" y="395.16">PG_SHDESCRIPTION</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="480,550 580,550 580,170 460,170 "/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="470" y1="170" x2="460" y2="165"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="470" y1="170" x2="460" y2="175"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 472.5 170 C 472.5,167.5 473.75,165 475,165 C 476.25,165 477.5,167.5 477.5,170 C 477.5,172.5 476.25,175 475,175 C 473.75,175 472.5,172.5 472.5,170"/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="200,310 240,310 240,410 289,410 "/>
+    <path style="fill: #ffffff" d="M 299 410 C 299,412.5 296.5,415 294,415 C 291.5,415 289,412.5 289,410 C 289,407.5 291.5,405 294,405 C 296.5,405 299,407.5 299,410z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 299 410 C 299,412.5 296.5,415 294,415 C 291.5,415 289,412.5 289,410 C 289,407.5 291.5,405 294,405 C 296.5,405 299,407.5 299,410"/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="480" y="140">
+    <tspan x="480" y="140">Study granting</tspan>
+    <tspan x="480" y="156">PLHDB permission</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="600" y="540">
+    <tspan x="600" y="540">PLHDB Permissions</tspan>
+    <tspan x="600" y="556">granted to</tspan>
+    <tspan x="600" y="572">study</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="140" y="160">
+    <tspan x="140" y="160">Postgres account</tspan>
+    <tspan x="140" y="176">granted PLHDB permission</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="89" y="240">
+    <tspan x="89" y="240">PLHDB permissions</tspan>
+    <tspan x="89" y="256">granted to Postgres</tspan>
+    <tspan x="89" y="272">account</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="249" y="316">
+    <tspan x="249" y="316">Description of</tspan>
+    <tspan x="249" y="332">Postgres account</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="227" y="424">
+    <tspan x="227" y="424">Postgres</tspan>
+    <tspan x="227" y="440">account</tspan>
+    <tspan x="227" y="456">described</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="240" y="960">
+    <tspan x="240" y="960">+ PERMISSION.Study may be 'all' instaed of referencing</tspan>
+    <tspan x="240" y="976">a study name.</tspan>
+  </text>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="340" y="180" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="340" y="180" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="344.564" y="195.18">
+        <tspan x="344.564" y="195.18">Username</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="340" y="140" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="340" y="140" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="345" y="155">
+        <tspan x="345" y="155">Access</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="340" y="100" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="340" y="100" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="344.526" y="115.16">
+        <tspan x="344.526" y="115.16">PERMISSION</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="340" y="160" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="340" y="160" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="344.564" y="175.18">
+        <tspan x="344.564" y="175.18">Study +</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="340" y="120" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="340" y="120" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="344.564" y="135.18">
+        <tspan x="344.564" y="135.18">PId</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="120" y="660" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="120" y="660" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="124.526" y="675.16">
+        <tspan x="124.526" y="675.16">TAXON</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="120" y="700" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="120" y="700" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="125" y="715">
+        <tspan x="125" y="715">Scientific_Name</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="120" y="720" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="120" y="720" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="125" y="735">
+        <tspan x="125" y="735">Common_Name</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="120" y="680" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="120" y="680" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="125" y="695">
+        <tspan x="125" y="695">TaxonId</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="580" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="580" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="364.564" y="595.18">
+        <tspan x="364.564" y="595.18">Owners</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="560" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="560" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="365" y="575">
+        <tspan x="365" y="575">Name</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="520" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="520" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="364.526" y="535.16">
+        <tspan x="364.526" y="535.16">STUDY</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="540" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="540" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="364.564" y="555.18">
+        <tspan x="364.564" y="555.18">SId</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="600" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="600" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="364.564" y="615.18">
+        <tspan x="364.564" y="615.18">TaxonId</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="360" y="620" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="360" y="620" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="364.564" y="635.18">
+        <tspan x="364.564" y="635.18">SiteId</tspan>
+      </text>
+    </g>
+  </g>
+  <text font-size="22.5778" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="200" y="60">
+    <tspan x="200" y="60">PLHDB "Infrastructure" Tables</tspan>
+  </text>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="460" y="840" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="460" y="840" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="464.564" y="855.18">
+        <tspan x="464.564" y="855.18">Code</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="460" y="820" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="460" y="820" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="464.526" y="835.16">
+        <tspan x="464.526" y="835.16">PROBABILITY_TYPE</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="460" y="860" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="460" y="860" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="465" y="875">
+        <tspan x="465" y="875">Description</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="460" y="880" width="160" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="460" y="880" width="160" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="465" y="895">
+        <tspan x="465" y="895">Symmetrical</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="280" y="840" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="280" y="840" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="285" y="855">
+        <tspan x="285" y="855">Code</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="280" y="820" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="280" y="820" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="284.526" y="835.16">
+        <tspan x="284.526" y="835.16">END_EVENT</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="280" y="880" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="280" y="880" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="285" y="895">
+        <tspan x="285" y="895">Final</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="280" y="860" width="100" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="280" y="860" width="100" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="285" y="875">
+        <tspan x="285" y="875">Description</tspan>
+      </text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="80" y="820" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="80" y="820" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="84.526" y="835.16">
+        <tspan x="84.526" y="835.16">START_EVENT</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="80" y="840" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="80" y="840" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="85" y="855">
+        <tspan x="85" y="855">Code</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="80" y="860" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="80" y="860" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="85" y="875">
+        <tspan x="85" y="875">Description</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="80" y="880" width="120" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="80" y="880" width="120" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="85" y="895">
+        <tspan x="85" y="895">Initial</tspan>
+      </text>
+    </g>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="400" y="1040">
+    <tspan x="400" y="1040">- 2 -</tspan>
+  </text>
+</svg>

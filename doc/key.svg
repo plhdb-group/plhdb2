@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="37cm" height="48cm" viewBox="56 139 723 944" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect style="fill: none; fill-opacity:0; stroke-width: 4; stroke-linejoin: round; stroke: #000000" x="58" y="228" width="420" height="400" rx="2.35099e-038" ry="2.35099e-038"/>
+  <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke-dasharray: 4; stroke: #000000" x="118" y="460" width="78" height="15" rx="2.35099e-038" ry="2.35099e-038"/>
+  <rect style="fill: none; fill-opacity:0; stroke-width: 4; stroke-linejoin: round; stroke: #000000" x="58" y="208" width="420" height="20" rx="2.35099e-038" ry="2.35099e-038"/>
+  <text font-size="24" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="226" y="163">
+    <tspan x="226" y="163">Entity Relationship Diagram Key</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="120" y="250" width="78" height="60"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="120" y="250" width="78" height="60"/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="120" y1="250" x2="120" y2="310"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="198" y1="250" x2="198" y2="310"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="120" y1="265" x2="198" y2="265"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="120" y1="280" x2="198" y2="280"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="120" y1="295" x2="198" y2="295"/>
+  <g>
+    <rect style="fill: #ffffff" x="240" y="290" width="78" height="60"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="240" y="290" width="78" height="60"/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="240" y1="290" x2="240" y2="350"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="318" y1="290" x2="318" y2="350"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="240" y1="305" x2="318" y2="305"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="240" y1="320" x2="318" y2="320"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="240" y1="335" x2="318" y2="335"/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="198,280 219,280 219,312 241,312 "/>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" x1="331" y1="277.5" x2="311.655" y2="294.427"/>
+    <polygon style="fill: #000000" points="308.362,290.664 304.129,301.012 314.947,298.19 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="308.362,290.664 304.129,301.012 314.947,298.19 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="336,344.5 336,344.5 290,344.5 290,333 "/>
+    <polygon style="fill: #000000" points="295,333 290,323 285,333 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="295,333 290,323 285,333 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" x1="366" y1="315.5" x2="344.5" y2="315.5"/>
+    <polygon style="fill: #000000" points="344.5,310.5 334.5,315.5 344.5,320.5 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="344.5,310.5 334.5,315.5 344.5,320.5 "/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="376" y="319.5">
+    <tspan x="376" y="319.5">Table</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="334" y="274.5">
+    <tspan x="334" y="274.5">Table name</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="347" y="348.5">
+    <tspan x="347" y="348.5">Column names</tspan>
+    <tspan x="347" y="364.5">(Name in view)</tspan>
+  </text>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="112" y="394.5">
+    <tspan x="112" y="394.5">Relationship between columns of two tables</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="155,376.5 214,376.5 214,329 "/>
+    <polygon style="fill: #000000" points="219,329 214,319 209,329 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="219,329 214,319 209,329 "/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="213" y="222">
+    <tspan x="213" y="222">General Key</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="118" y="415" width="78" height="45"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="118" y="415" width="78" height="45"/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="118" y1="430" x2="196" y2="430"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="118" y1="445" x2="196" y2="445"/>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="267" y="472">
+    <tspan x="267" y="472">Computed column</tspan>
+  </text>
+  <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke-dasharray: 4; stroke: #000000" x="246.3" y="511.8" width="219" height="95.2" rx="2.35099e-038" ry="2.35099e-038"/>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 3; stroke-linejoin: round; stroke: #000000" x1="258" y1="468" x2="236.5" y2="468"/>
+    <polygon style="fill: #000000" points="236.5,463 226.5,468 236.5,473 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="236.5,463 226.5,468 236.5,473 "/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="465" y1="530" x2="247" y2="530"/>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="268" y="547">
+    <tspan x="268" y="547">Computed column explained</tspan>
+  </text>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" points="196,467.5 221.5,467.5 221.5,520.5 247,520.5 "/>
+  <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke-dasharray: 4; stroke: #000000" x="247" y="511" width="218" height="19" rx="2.35099e-038" ry="2.35099e-038"/>
+  <g>
+    <rect style="fill: #ffffff" x="311.7" y="553.2" width="78" height="45"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="311.7" y="553.2" width="78" height="45"/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="311.7" y1="568.2" x2="389.7" y2="568.2"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="311.7" y1="583.2" x2="389.7" y2="583.2"/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 20 4 4 4 4 4; stroke: #000000" points="118,437.5 90,437.5 90,590 310,590 "/>
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 20 8 4 8; stroke: #000000" points="118,452 103,452 103,575.7 311.7,575.7 "/>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="109.7" y="542.2">
+    <tspan x="109.7" y="542.2">Relationship used</tspan>
+    <tspan x="109.7" y="558.2">in computation</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" x1="139.2" y1="522.2" x2="117.7" y2="522.2"/>
+    <polygon style="fill: #000000" points="117.7,517.2 107.7,522.2 117.7,527.2 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="117.7,517.2 107.7,522.2 117.7,527.2 "/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="122.7" y="606.2">
+    <tspan x="122.7" y="606.2">Inequality used </tspan>
+    <tspan x="122.7" y="622.2">in computation</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" x1="114.2" y1="620.2" x2="113.526" y2="605.488"/>
+    <polygon style="fill: #000000" points="118.521,605.259 113.069,595.498 108.531,605.717 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 3; stroke: #000000" points="118.521,605.259 113.069,595.498 108.531,605.717 "/>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="265.7" y="525.4">
+    <tspan x="265.7" y="525.4">(Computed column name)</tspan>
+  </text>
+  <g>
+    <g>
+      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke: #000000" x="538" y="388" width="239.3" height="20" rx="2.35099e-038" ry="2.35099e-038"/>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="623" y="402">
+        <tspan x="623" y="402">Footnote</tspan>
+      </text>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="571" y="403">
+        <tspan x="571" y="403">+</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="267.928" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="267.928" width="238.645" height="20"/>
+      </g>
+      <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="555.958" y1="277.542" x2="589.704" y2="277.692"/>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="620.716" y="284.492">
+        <tspan x="620.716" y="284.492">One to one</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="287.786" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="287.786" width="238.645" height="20"/>
+      </g>
+      <g>
+        <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="555.954" y1="298.992" x2="588.954" y2="298.992"/>
+        <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="578.954" y1="298.992" x2="588.954" y2="303.992"/>
+        <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="578.954" y1="298.992" x2="588.954" y2="293.992"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="620.716" y="302.492">
+        <tspan x="620.716" y="302.492">One to many</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="308" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="308" width="238.645" height="20"/>
+      </g>
+      <g>
+        <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="555.962" y1="316.442" x2="578.474" y2="316.61"/>
+        <path style="fill: #ffffff" d="M 588.474 316.685 C 588.455,319.184 585.937,321.666 583.437,321.647 C 580.937,321.628 578.456,319.11 578.474,316.61 C 578.493,314.11 581.012,311.629 583.511,311.647 C 586.011,311.666 588.493,314.185 588.474,316.685z"/>
+        <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 588.474 316.685 C 588.455,319.184 585.937,321.666 583.437,321.647 C 580.937,321.628 578.456,319.11 578.474,316.61 C 578.493,314.11 581.012,311.629 583.511,311.647 C 586.011,311.666 588.493,314.185 588.474,316.685"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="621.716" y="323.492">
+        <tspan x="621.716" y="323.492">May not exist</tspan>
+      </text>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="327.504" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="327.504" width="238.645" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="621.716" y="342.742">
+        <tspan x="621.716" y="342.742">Supports computation</tspan>
+      </text>
+      <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 20 8 4 8; stroke: #000000" x1="546.716" y1="339.342" x2="602.716" y2="337.342"/>
+    </g>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="248.07" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="248.07" width="238.645" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="543.216" y="263.542">
+        <tspan x="543.216" y="263.542">Symbol</tspan>
+      </text>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="620.716" y="263.542">
+        <tspan x="620.716" y="263.542">Description</tspan>
+      </text>
+    </g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="538" y1="268.07" x2="776.646" y2="268.07"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="614" y1="408" x2="614.738" y2="246.628"/>
+    <g>
+      <g>
+        <rect style="fill: #ffffff" x="538" y="226.44" width="238.645" height="20"/>
+        <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="538" y="226.44" width="238.645" height="20"/>
+      </g>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:700" x="596.966" y="240.342">
+        <tspan x="596.966" y="240.342">Relationship Key</tspan>
+      </text>
+    </g>
+    <g>
+      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke: #000000" x="538" y="348" width="239" height="20" rx="2.35099e-038" ry="2.35099e-038"/>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="621.7" y="362">
+        <tspan x="621.7" y="362">Inequality</tspan>
+      </text>
+      <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke-dasharray: 20 4 4 4 4 4; stroke: #000000" x1="548.704" y1="357.004" x2="606" y2="357.8"/>
+    </g>
+    <g>
+      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke-linejoin: round; stroke: #000000" x="538" y="368" width="239.3" height="20" rx="2.35099e-038" ry="2.35099e-038"/>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="573.3" y="382.8">
+        <tspan x="573.3" y="382.8">*</tspan>
+      </text>
+      <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="623" y="382">
+        <tspan x="623" y="382">Has a support table</tspan>
+      </text>
+    </g>
+  </g>
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="400" y="1080">
+    <tspan x="400" y="1080">- 1 -</tspan>
+  </text>
+</svg>

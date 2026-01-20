@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="20cm" height="36cm" viewBox="180 331 392 711" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="180" y="1040">
+    <tspan x="180" y="1040">Copyright (C) 2016 The Meme Factory, Inc.  http://www.meme.com/</tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:700" x="400" y="360">
+    <tspan x="400" y="360">PLHDB</tspan>
+    <tspan x="400" y="395.278">Entity-Relationship</tspan>
+    <tspan x="400" y="430.556">Diagrams</tspan>
+  </text>
+</svg>
