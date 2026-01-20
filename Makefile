@@ -88,8 +88,8 @@ DB_PATH=./db
 # use TCP instead of Unix socket
 export SERVERHOST=localhost
 
-.PHONY: db-init
-db-init:
+.PHONY: dinitdb
+dinitdb:
 # Install www
 	docker compose exec app bash -c "make install_www"
 
