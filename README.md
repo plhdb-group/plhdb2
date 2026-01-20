@@ -67,3 +67,68 @@ the license(s) used by the projects so extended.
 >  along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 [GPL v3 license]: http://www.gnu.org/copyleft/gpl.html
+
+## Local Development (Docker)
+
+### Description
+
+This repository can be run locally using Docker to provide a reproducible development environment.
+Docker is not used in staging or production at this time; it exists solely to simplify local setup.
+
+The Dockerized setup provides:
+- PostgreSQL
+- An app container to run `make`, `m4`, and database scripts
+- Nginx serving the generated static site
+- Adminer for database inspection
+
+`make` remains the source of truth
+Docker invokes existing `make` targets rather than replacing them.
+
+### Prerequisites
+- Docker
+- Docker Compose (v2)
+
+Verify:
+```
+docker --version
+docker compose version
+```
+
+### Usage
+
+#### Setup
+
+To build and start containers use `make dbuild`
+Verify: `docker compose ps` - all services should be in the `Up` state
+
+To initialize the database and build the site use `make dinitdb`
+
+#### Access the application
+
+- Website: http://localhost:8080
+- Adminer: http://localhost:8081
+  - System: PostgreSQL
+  - Server: db
+  - Username: postgres
+  - Password: postgres
+  - Database: (*optional*)
+> Adminer runs locally for convenience only
+> In production, Adminer is on a private network
+
+#### Working with the Database
+
+To open a shell in the app container `docker compose exec app bash`
+To connect with psql: `psql -h db -U postgres`
+> Always specify -h db
+> Omitting -h causes psql to try a Unix socket, which does not exist
+
+#### Rebuilding / Resetting
+
+To rebuild containers use `make drebuild`
+
+To stop everything and remove the data volume use `make dclean`
+> Then restart and reinitialize: `make dbuild` & `make dinitdb`
+
+### Notes
+- The Postgres container does not expose a host port. Meaning, there are no port conflicts with other Dockerized apps or production database connections (unless explicitly exposed)
+- The design keeps Docker out of production concerns and preserves the Make-based workflow while avoding fagile Unix socket assumptions
