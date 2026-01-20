@@ -70,6 +70,8 @@ the license(s) used by the projects so extended.
 
 ## Local Development (Docker)
 
+Docker is provided for "developer convenience" - it mirrors the production environment conceptually but not literally.
+
 ### Description
 
 This repository can be run locally using Docker to provide a reproducible development environment.
@@ -81,8 +83,7 @@ The Dockerized setup provides:
 - Nginx serving the generated static site
 - Adminer for database inspection
 
-`make` remains the source of truth
-Docker invokes existing `make` targets rather than replacing them.
+The database is generated from `M4` templates automatically. Docker invokes existing `Make` targets rather than replace this system.
 
 ### Prerequisites
 - Docker
@@ -98,10 +99,13 @@ docker compose version
 
 #### Setup
 
-To build and start containers use `make dbuild`
-Verify: `docker compose ps` - all services should be in the `Up` state
+To build and start containers
+- use: `make dbuild`
+- verify: `docker compose ps` - all services should be in the `Up` state
 
-To initialize the database and build the site use `make dinitdb`
+To initialize the database and build the site
+- use: `make dinitdb`
+- verify: access the application or work with the database
 
 #### Access the application
 
@@ -112,23 +116,30 @@ To initialize the database and build the site use `make dinitdb`
   - Username: postgres
   - Password: postgres
   - Database: (*optional*)
-> Adminer runs locally for convenience only
-> In production, Adminer is on a private network
+
+> Adminer runs locally for convenience only - in production, Adminer is on a private network
 
 #### Working with the Database
 
-To open a shell in the app container `docker compose exec app bash`
-To connect with psql: `psql -h db -U postgres`
+To open a shell in the app container
+- use: `docker compose exec app bash`
+
+To connect with psql
+- use: `psql -h db -U postgres`
+
 > Always specify -h db
+>
 > Omitting -h causes psql to try a Unix socket, which does not exist
 
 #### Rebuilding / Resetting
 
-To rebuild containers use `make drebuild`
+To rebuild containers
+- use: `make drebuild`
 
-To stop everything and remove the data volume use `make dclean`
-> Then restart and reinitialize: `make dbuild` & `make dinitdb`
+To stop everything and remove the data volume
+- use: `make dclean`
+- then restart and reinitialize (`make dbuild` & `make dinitdb`)
 
 ### Notes
-- The Postgres container does not expose a host port. Meaning, there are no port conflicts with other Dockerized apps or production database connections (unless explicitly exposed)
-- The design keeps Docker out of production concerns and preserves the Make-based workflow while avoding fagile Unix socket assumptions
+- The Postgres container does not expose a host port. Meaning, there are no port conflicts with other Dockerized apps or production database connections (unless explicitly exposed).
+- The design keeps Docker out of production concerns and preserves the Make-based workflow while avoding fagile Unix socket assumptions.
