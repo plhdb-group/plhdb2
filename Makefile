@@ -62,3 +62,55 @@ clean:
 	rm -rf www
 	make -C db clean
 	make -C bin clean
+
+##   dup                 Compose docker images and volumes in detached mode
+.PHONY: dup
+dbuild:
+	docker compose up -d
+
+##   dbuild              Build docker images and volumes in detached mode
+.PHONY: dbuild
+dbuild:
+	docker compose up -d --build
+
+##   dclean              Clean docker images and volumes
+.PHONY: dclean
+dclean: 
+	docker compose exec app bash -c "make clean"
+	docker compose down
+	docker volume rm plhdb_pgdata
+
+##   dreup              Re-compose docker
+.PHONY: dreup
+dbump:
+	docker compose down && docker compose up -d
+
+
+##   drebuild           Re-build docker
+.PHONY: drebuild
+dbump:
+	docker compose down && docker compose up -d --build
+
+# POSTGRES_CONTAINER=$(shell docker compose ps -q db)
+BIN_PATH=./bin
+DB_PATH=./db
+
+# use TCP instead of Unix socket
+export SERVERHOST=localhost
+
+.PHONY: dinitdb
+dinitdb:
+# Install www
+	docker compose exec app bash -c "make install_www"
+
+# Install utility scripts
+	docker compose exec app bash -c "cd $(BIN_PATH) && PLHDB_DB=plhdb make install"
+
+# Create roles
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=postgres PLHDB_DB=plhdb make roles"
+
+# Create databases
+	docker compose exec app bash -c "cd $(DB_PATH) && PLHDB_DB=plhdb make databases"
+
+# Install tables, functions, views, triggers, policies
+	docker compose exec app bash -c "cd $(DB_PATH) && PGPASSWORD=foo PLHDB_DB=plhdb make install"

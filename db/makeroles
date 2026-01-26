@@ -32,7 +32,8 @@
 # Constants
 
 # Use Unix socket
-export SERVERHOST=/run/postgresql
+export DEFAULT_SERVERHOST=/run/postgresql
+export SERVERHOST="${SERVERHOST:-$DEFAULT_SERVERHOST}"
 
 # SQL generation functions
 
